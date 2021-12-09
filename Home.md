@@ -7,3 +7,9 @@ Retina is a system for data rescue and training of machine learning algorithms. 
 ### Contributors
 1. Dr. Pablo Canziani
 2. Dr. Gabriela Lakkis
+
+### Testers
+1. Carola Toro
+2. Ale Intriago
+3. Clarisa Tissier
+4. Cintia Paz
